@@ -1,10 +1,10 @@
 # =============================================================================
 # mihomo 配置 · ACL4SSR 游戏分流增强（全内联）
 # 由 sb-oneclick-new/assets/acl4ssr_build.py v2.0.0 自动生成，请勿手改。
-# 生成时间(UTC): 2026-12-21T11:57:18Z
+# 生成时间(UTC): 2026-12-22T11:44:33Z
 # 规则来源 ini: https://raw.githubusercontent.com/cainiao524/acl4ssr-steam/main/ACL4SSR_Online_Full_GameControl_MultiMode.ini
 # ini sha256: dcde70207cdf461778d98d8a1fe1e6d5201237f2fa2ac3aa33edcc8460157216
-# 策略组 36 个 / 节点 2 个 / 规则 11320 条（规则与节点均为内联，无在线依赖）
+# 策略组 36 个 / 节点 2 个 / 规则 11326 条（规则与节点均为内联，无在线依赖）
 #
 # 三大坑处理说明：
 #   坑1 URL-REGEX 等旧版 Clash 类型：按 mihomo v1.19.x 类型白名单过滤，已丢弃 12 条
@@ -2586,11 +2586,17 @@ rules:
   - "DOMAIN,setup.workos.com,💬 Ai平台"
   - "DOMAIN,workos.imgix.net,💬 Ai平台"
   - "DOMAIN,api.statsig.com,💬 Ai平台"
+  - "DOMAIN,browser-intake-datadoghq.com,💬 Ai平台"
   - "DOMAIN,js.stripe.com,💬 Ai平台"
+  - "DOMAIN,o207216.ingest.sentry.io,💬 Ai平台"
+  - "DOMAIN,o207216.ingest.us.sentry.io,💬 Ai平台"
+  - "DOMAIN,o33249.ingest.sentry.io,💬 Ai平台"
+  - "DOMAIN,o33249.ingest.us.sentry.io,💬 Ai平台"
   - "DOMAIN,openaiassets.blob.core.windows.net,💬 Ai平台"
   - "DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,💬 Ai平台"
   - "DOMAIN,openaicomproductionae4b.blob.core.windows.net,💬 Ai平台"
   - "DOMAIN,production-openaicom-storage.azureedge.net,💬 Ai平台"
+  - "DOMAIN,rum.browser-intake-datadoghq.com,💬 Ai平台"
   - "DOMAIN-SUFFIX,chatgpt.site,💬 Ai平台"
   - "DOMAIN-SUFFIX,host.livekit.cloud,💬 Ai平台"
   - "DOMAIN-SUFFIX,oaistatsig.com,💬 Ai平台"

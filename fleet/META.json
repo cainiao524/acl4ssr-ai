@@ -2,16 +2,16 @@
   "artifacts": {
     "full_reference": {
       "file": "acl4ssr-game.full.yaml",
-      "sha256": "3b0fc49346e08438c8555cc309627960df0a083cd675621ecde52cc23db8e342"
+      "sha256": "0880674ab726d5df0dff3278ec16feaddab7d123a08a6e575d8000f2edb9bfb4"
     },
     "template": {
       "file": "acl4ssr-game.template.yaml",
-      "sha256": "56161de4d207d34e6cddb5021a7d18c7de0a9111b6120529bf144628c7fefb0f"
+      "sha256": "ac93a91a272a0220c27f4f3f6fe49c6dd2e1a3a42d1c8591020fc749ed9fc157"
     }
   },
-  "built_at_utc": "2026-12-21T11:57:31Z",
+  "built_at_utc": "2026-12-22T11:44:46Z",
   "group_count": 36,
-  "rule_count": 11319,
+  "rule_count": 11325,
   "rulesets": {
     "count": 42,
     "sha256": {
@@ -28,8 +28,8 @@
       "rule11.list": "483f613b31a1c054ddfffa6584b449f4447944ea58b8c1fc06b67eb13c09db89",
       "rule12.list": "82a8806f260c92b605f7a6abd2a0f20b79239cba4b578773b2f93151ac3e971b",
       "rule13.list": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab",
-      "rule14.list": "178fd774e65e223c6a9a2d282094c5b7922cbcc2f5e670fb27f62db8ac8c4560",
-      "rule15.list": "c98063d4f5813972dfaf766880be5308600520b13e18c2f7941d3d49134048f5",
+      "rule14.list": "240985a5565ae9e5f2899d671bcb665f080b0e5c9ba72a155ed32b0a0df6ce84",
+      "rule15.list": "6b52a39992f9a2acf1221dbb6c6ba119831011c5af9cf7392e966153403bc8c8",
       "rule16.list": "8254e2518082103b7b3f88063562cefc3e04350b74aa411aad0ee4a66e8a9338",
       "rule17.list": "9b31b32663d4e38cada177af76dcdef92121ea6bbfab48974a0c4fb914546cf0",
       "rule18.list": "ab7682a37d074a33ef04a3012e01002ed9388b791ae9d0c09038ba3deced51d6",
