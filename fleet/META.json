@@ -2,14 +2,14 @@
   "artifacts": {
     "full_reference": {
       "file": "acl4ssr-game.full.yaml",
-      "sha256": "d5f6af832697a0180d7295ea120726f47f23062e9db91647b9536653a1602f68"
+      "sha256": "460d23d30ac5f4b533ca22ffe8deec8f8513b65338e4b2f71055508c82140972"
     },
     "template": {
       "file": "acl4ssr-game.template.yaml",
-      "sha256": "66a49e26c8a4b685f1dc66a6de073c1f500ed24f5931f6d366f5ce7a360685a7"
+      "sha256": "ccf94c191e4c3099466991ca873011ae159fb1081fe1c09ad75f075c43c111bc"
     }
   },
-  "built_at_utc": "2026-12-26T11:03:42Z",
+  "built_at_utc": "2026-12-27T11:14:27Z",
   "group_count": 36,
   "rule_count": 11325,
   "rulesets": {
